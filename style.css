@@ -1,0 +1,22 @@
+/* Custom Jersey Marker */
+.jersey {
+  position: absolute; width: 45px; height: 45px; 
+  background-image: url('https://cdn-icons-png.flaticon.com/512/861/861506.png'); 
+  background-size: contain; background-repeat: no-repeat;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 100; cursor: pointer; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3));
+}
+.jersey.red { filter: sepia(1) saturate(5) hue-rotate(-50deg); }
+.jersey.white { filter: brightness(2); }
+
+.jersey span {
+  font-size: 10px; font-weight: 900; color: #111; margin-top: 5px; text-shadow: 1px 1px 0 white;
+}
+
+body.user-player .coach-only { display: none !important; }
+.nav-btn { @apply text-2xl transition-all duration-300; }
+.tab-content { animation: slideUp 0.3s ease-out; }
+.player-slot { @apply w-12 h-12 rounded-2xl border-2 border-white/40 bg-white/10 flex items-center justify-center text-[10px] font-black text-white cursor-pointer; }
+
+@keyframes slideUp { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+#header-img img, #prof-img-box img { width: 100%; height: 100%; object-fit: cover; }
